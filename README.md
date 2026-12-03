@@ -45,7 +45,7 @@ class HusanSuyunov:
 
 | 💼 Tajriba | 📦 Repozitoriylar | 🚀 Loyihalar | 🏅 Sertifikatlar | 🏆 O'quvchilar natijalari | 📈 committers.top |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **5+ yil** | **140+** | **[11](https://husanbek-coder.uz/projects)** | **[9](https://husanbek-coder.uz/certificates)** | **[22](https://husanbek-coder.uz/students)** | **[#34 / 256](https://committers.top/uzbekistan.html#Xusanbek0039)** |
+| **5+ yil** | **140** | **[11](https://husanbek-coder.uz/projects)** | **[9](https://husanbek-coder.uz/certificates)** | **[24](https://husanbek-coder.uz/students)** | **[#34 / 256](https://committers.top/uzbekistan.html#Xusanbek0039)** |
 
 <sub>committers.top — O'zbekistondagi eng faol GitHub foydalanuvchilari reytingi (2026-noyabr holati)</sub>
 
@@ -180,6 +180,7 @@ class HusanSuyunov:
 
 - 🥇 **Doniyorbek Normurodov** — “Ideaton” startaplar tanlovi (Zomin tumani, 30.04.2026), yakka tartibda **1-o'rin** · [manba](https://gov.uz/oz/zomin/news/view/160109)
 - 🥉 **Mirkomil Noraliyev** — o'sha tanlovda **3-o'rin**; IT Creative Academy hosting serverining administratori
+- 💼 **Doniyorbek Normurodov** va **Behnur Orishev** — IT Center Zomin tuman filialiga ishga joylashdi: maktab o'quvchilariga kompyuter savodxonligidan dars beradi
 - 🥈 **MarosimGo jamoasi** (Burxon Meliyev, Mirsaid Ibrohimov va boshqalar) — AI Talents Jizzax 2026 hakatonida **2-o'rin**
 - 📜 **Doniyorbek Normurodov** — National AI Hackathon: Jizzakh (29.06–02.07.2026) ishtirokchisi
 - 🎓 **12 ta bitiruvchi** — “Kompyuter savodxonligi” kursi (Zomin tumani “Mustaqillik” MFY, 2026-sentabr), Raqamli ta'limni rivojlantirish markazi sertifikatlari
@@ -200,16 +201,16 @@ class HusanSuyunov:
 ## 📊 GitHub statistikasi
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=xusanbek0039&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=080c14&title_color=00f7ff&icon_color=39ff7e&text_color=d4e6f1&border_radius=8" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=xusanbek0039&theme=tokyonight&hide_border=true&background=080c14&stroke=1e2d45&ring=00f7ff&fire=ff8c00&currStreakLabel=00f7ff&border_radius=8" alt="GitHub streak" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Xusanbek0039&theme=tokyonight" alt="GitHub profili va hissalar grafigi" />
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xusanbek0039&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=080c14&title_color=00f7ff&text_color=d4e6f1&border_radius=8" alt="Top languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Xusanbek0039&theme=tokyonight" alt="GitHub statistikasi" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Xusanbek0039&theme=tokyonight" alt="Tillar bo'yicha repozitoriylar" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xusanbek0039&theme=tokyo-night&hide_border=true&bg_color=080c14&color=00f7ff&line=39ff7e&point=ff8c00" alt="Activity graph" />
+  <img width="80%" src="https://streak-stats.demolab.com/?user=Xusanbek0039&theme=tokyonight&hide_border=true&background=080c14&stroke=1e2d45&ring=00f7ff&fire=ff8c00&currStreakLabel=00f7ff&border_radius=8" alt="GitHub streak" />
 </div>
 
 ---
